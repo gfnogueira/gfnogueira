@@ -27,11 +27,11 @@
 ## ☁️ Today's Status
 
 > 💬 "Stay calm and grep logs."  
-> 💵 1 USD = R$ 5.96  
-> 💶 1 EUR = R$ 6.51  
-> ₿ 1 BTC = R$ 352800.00  
-> 🌦️ Florianópolis: 23.3ºC, Wind: 15.4km/h  
-> 🛠️ Status: Spinning up environments like pizza boxes 🍕🧃
+> 💵 1 USD = R$ 5.89  
+> 💶 1 EUR = R$ 6.46  
+> ₿ 1 BTC = R$ 348911.00  
+> 🌦️ Florianópolis: 23.3ºC, Wind: 24.2km/h  
+> 🛠️ Status: Git blame — therapeutic and dangerous 🕵️‍♂️
 <!-- END_STATUS -->
 
 ---
