@@ -27,11 +27,11 @@
 ## ☁️ Today's Status
 
 > 💬 "Stay calm and grep logs."  
-> 💵 1 USD = R$ 5.74  
+> 💵 1 USD = R$ 5.76  
 > 💶 1 EUR = R$ 6.20  
-> ₿ 1 BTC = R$ 273781.00  
-> 🌦️ Florianópolis: 24.0ºC, Wind: 14.0km/h  
-> 🛠️ Status: Running pentests… on my patience 🧪😤
+> ₿ 1 BTC = R$ 253200.00  
+> 🌦️ Florianópolis: 23.1ºC, Wind: 2.4km/h  
+> 🛠️ Status: On-call, on-coffee, on-edge ☕📞😅
 <!-- END_STATUS -->
 
 ---
