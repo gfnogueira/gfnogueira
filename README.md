@@ -28,10 +28,10 @@
 
 > 💬 "Stay calm and grep logs."  
 > 💵 1 USD = R$ 5.65  
-> 💶 1 EUR = R$ 6.04  
-> ₿ 1 BTC = R$ 280369.00  
-> 🌦️ Florianópolis: 30.4ºC, Wind: 7.7km/h  
-> 🛠️ Status: More dashboards, less answers 📊🤷‍♂️
+> 💶 1 EUR = R$ 6.05  
+> ₿ 1 BTC = R$ 279285.00  
+> 🌦️ Florianópolis: 32.2ºC, Wind: 13.6km/h  
+> 🛠️ Status: Threat modeling with vibes only 🧘‍♂️🔒
 <!-- END_STATUS -->
 
 ---
