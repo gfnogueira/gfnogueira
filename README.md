@@ -29,9 +29,9 @@
 > 💬 "Stay calm and grep logs."  
 > 💵 1 USD = R$ 5.65  
 > 💶 1 EUR = R$ 6.04  
-> ₿ 1 BTC = R$ 278492.00  
-> 🌦️ Florianópolis: 35.4ºC, Wind: 19.9km/h  
-> 🛠️ Status: Compiling code and existential crises ☕🤯
+> ₿ 1 BTC = R$ 281856.00  
+> 🌦️ Florianópolis: 28.8ºC, Wind: 24.8km/h  
+> 🛠️ Status: Beer me before I kubectl delete 🍻📦
 <!-- END_STATUS -->
 
 ---
