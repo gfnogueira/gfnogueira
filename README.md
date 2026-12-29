@@ -27,11 +27,11 @@
 ## ☁️ Today's Status
 
 > 💬 "Stay calm and grep logs."  
-> 💵 1 USD = R$ 5.65  
-> 💶 1 EUR = R$ 6.04  
-> ₿ 1 BTC = R$ 277333.00  
-> 🌦️ Florianópolis: 25.7ºC, Wind: 12.6km/h  
-> 🛠️ Status: Beer me before I kubectl delete 🍻📦
+> 💵 1 USD = R$ 5.67  
+> 💶 1 EUR = R$ 6.05  
+> ₿ 1 BTC = R$ 271633.00  
+> 🌦️ Florianópolis: 29.6ºC, Wind: 13.3km/h  
+> 🛠️ Status: Too early for this incident… where's my coffee? 😵☕
 <!-- END_STATUS -->
 
 ---
