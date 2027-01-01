@@ -27,11 +27,11 @@
 ## ☁️ Today's Status
 
 > 💬 "Stay calm and grep logs."  
-> 💵 1 USD = R$ 5.69  
-> 💶 1 EUR = R$ 6.03  
-> ₿ 1 BTC = R$ 280303.00  
-> 🌦️ Florianópolis: 27.3ºC, Wind: 27.0km/h  
-> 🛠️ Status: Container escape attempts: blocked (for now) 🐳🚷
+> 💵 1 USD = R$ 5.72  
+> 💶 1 EUR = R$ 6.04  
+> ₿ 1 BTC = R$ 280102.00  
+> 🌦️ Florianópolis: 24.8ºC, Wind: 14.8km/h  
+> 🛠️ Status: Prometheus alert: sanity level < 5% 📉
 <!-- END_STATUS -->
 
 ---
